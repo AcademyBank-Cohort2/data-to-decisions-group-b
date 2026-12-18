@@ -1,0 +1,4 @@
+~$*.xlsx
+*.tmp
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
